@@ -1,0 +1,92 @@
+body {
+    background-color: white; 
+    padding: 0px;
+    margin: 0; 
+}
+header{
+    background-color: rgb(151, 46, 46);
+    padding: 20px 30px;
+    color: white;
+}
+header h1 {
+    margin: 5px;
+    font-size: 45px;
+}
+header p {
+    margin: 5px;
+    font-size: 30px;
+}
+.container {
+    display: flex;
+    max-width: none;
+    width: 100%;
+    background: none;
+}
+.experience {
+    padding: 20px;
+    flex: 1;
+}
+.experience h2 {
+    border-bottom: 3px solid rgb(151, 46, 46);
+    padding-bottom: 6px;
+    margin-bottom: 10px;
+    font-size: 30px;
+    color: rgb(151, 46, 46);
+
+}
+.experience h3 {
+    margin-bottom: 4px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.job-title {
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: rgba(151, 46, 46, 0.777); 
+}
+.job-description{
+    margin-right: 200px;
+}
+.barra-derecha {
+    padding: 20px;
+    background-color: rgb(151, 46, 46);
+    color: white;
+    margin-left: auto;
+    width: 300px;
+}
+.barra-derecha ul {
+    list-style: none;   
+    padding-left: 0;
+    margin: 0;          
+}
+.barra-derecha h2 {
+    border-bottom: 3px solid white;
+    padding-bottom: 6px;
+    margin-bottom: 10px;
+    font-size: 30px;
+    color:white;
+}
+.skill {
+    margin-bottom: 15px;
+}
+
+.skill span {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: white;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 20px;
+    background: transparent;
+    height: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress {
+    height: 100%;
+    background-color: rgb(87, 24, 24);
+    border-radius: 10px 0 0 10px;
+}

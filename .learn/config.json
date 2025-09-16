@@ -1,0 +1,128 @@
+{
+    "config": {
+        "port": 3000,
+        "os": "linux",
+        "editor": {
+            "mode": "extension",
+            "agent": "vscode",
+            "version": "5.0.273"
+        },
+        "dirPath": "./.learn",
+        "configPath": "learn.json",
+        "outputPath": ".learn/dist",
+        "publicPath": "/preview",
+        "publicUrl": "https://3000-breathecode-exercisebui-lefofgeqjxx.ws-eu121.gitpod.io",
+        "contact": "https://github.com/learnpack/learnpack/issues/new",
+        "language": "auto",
+        "autoPlay": false,
+        "projectType": "project",
+        "grading": "isolated",
+        "exercisesPath": "./",
+        "webpackTemplate": null,
+        "disableGrading": false,
+        "disabledActions": [],
+        "actions": [],
+        "entries": {
+            "html": "index.html",
+            "vanillajs": "index.js",
+            "react": "app.jsx",
+            "node": "app.js",
+            "python3": "app.py",
+            "java": "app.java"
+        },
+        "suggestions": {
+            "agent": null
+        },
+        "warnings": {},
+        "slug": "build-your-resume-html-css",
+        "title": "Build your resume in HTML/CSS",
+        "description": "Practice HTML and CSS by building your Resume.",
+        "preview": "https://github.com/breatheco-de/exercise-build-your-resume-html-css/blob/master/.learn/assets/preview.png?raw=true",
+        "status": "published",
+        "duration": 3,
+        "difficulty": "beginner",
+        "solution": "https://github.com/breatheco-de/exercise-build-your-resume-html-css/tree/solution",
+        "technologies": [
+            "html",
+            "css",
+            "flexbox",
+            "layouts"
+        ],
+        "talents": [],
+        "translations": [
+            "es",
+            "en"
+        ],
+        "validationAt": 1758009128119,
+        "validationStatus": "success"
+    },
+    "address": "https://breathecode-exercisebui-lefofgeqjxx.ws-eu121.gitpod.io",
+    "currentExercise": null,
+    "exercises": [
+        {
+            "position": 0,
+            "path": "./",
+            "slug": "default-index",
+            "translations": {
+                "es": "README.es.md",
+                "us": "README.md"
+            },
+            "language": "html",
+            "entry": ".//index.html",
+            "title": "default-index",
+            "graded": false,
+            "files": [
+                {
+                    "path": ".//.git",
+                    "name": ".git",
+                    "hidden": true
+                },
+                {
+                    "path": ".//.github",
+                    "name": ".github",
+                    "hidden": true
+                },
+                {
+                    "path": ".//.learn",
+                    "name": ".learn",
+                    "hidden": true
+                },
+                {
+                    "path": ".//LICENSE.md",
+                    "name": "LICENSE.md",
+                    "hidden": true
+                },
+                {
+                    "path": ".//README.es.md",
+                    "name": "README.es.md",
+                    "hidden": true
+                },
+                {
+                    "path": ".//README.md",
+                    "name": "README.md",
+                    "hidden": true
+                },
+                {
+                    "path": ".//index.html",
+                    "name": "index.html",
+                    "hidden": false
+                },
+                {
+                    "path": ".//learn.json",
+                    "name": "learn.json",
+                    "hidden": true
+                },
+                {
+                    "path": ".//package-lock.json",
+                    "name": "package-lock.json",
+                    "hidden": true
+                }
+            ],
+            "done": false
+        }
+    ],
+    "bugsLink": null,
+    "videoSolutions": false,
+    "localhostOnly": false,
+    "session": 8996947039553626000
+}
